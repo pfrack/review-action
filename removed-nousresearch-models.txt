@@ -1,2 +1,3 @@
+tencent/hy4-flash:free
 upstage/solar-mini4:free
 stepfun/step-3.7-flash:free
