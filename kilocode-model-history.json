@@ -18,16 +18,15 @@
   "kilocode": {
     "models": [
       "kilo-auto/free",
+      "scaledown/toolcall:free",
       "baidu/ernie-5.5-flash-preview:free",
       "liquid/lfm-3-1.7b:free",
-      "particle-ai/particle-1:free",
       "recursive/flint-v1.0:free",
       "nvidia/nemotron-3.5-super-vl:free",
       "nvidia/nemotron-3.5-lightning:free",
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "openrouter/free",
-      "reflection/beam-free"
+      "openrouter/free"
     ]
   }
 }
