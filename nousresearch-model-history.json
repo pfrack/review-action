@@ -2,7 +2,6 @@
   "nousresearch": {
     "models": [
       "upstage/solar-mini4:free",
-      "tencent/hy4-flash:free",
       "stepfun/step-3.7-flash:free"
     ]
   }
