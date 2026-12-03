@@ -25773,6 +25773,8 @@ const SWE_BENCH_SCORES = {
     'codestral-2508': 0.650,
     'codestral-latest': 0.650,
     // OpenRouter free-tier models (measured/estimated scores)
+    '~recursive/flint-latest:free': 0.5,
+    'recursive/flint-v1.1:free': 0.5,
     'qwen/qwen4-max:free': 0.5,
     'tencent/hy4-flash:free': 0.5,
     'inclusionai/ling-3.2-flash:free': 0.5,
