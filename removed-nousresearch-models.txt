@@ -1,1 +1,2 @@
+upstage/solar-mini-4-5:free
 stepfun/step-3.7-flash:free
