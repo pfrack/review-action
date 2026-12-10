@@ -1,0 +1,7 @@
+{
+  "nousresearch": {
+    "models": [
+      "upstage/solar-mini-4-5:free"
+    ]
+  }
+}

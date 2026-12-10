@@ -1,0 +1,12 @@
+nvidia/nemotron-3-ultra-550b-a55b:free
+nvidia/nemotron-3.5-lightning:free
+openrouter/free
+kilo-auto/free
+nvidia/nemotron-3.5-super-vl:free
+liquid/lfm-3-1.7b:free
+particle-ai/particle-1:free
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+meta/muse-ember-1.1:free
+recursive/flint-v1.1:free
+scaledown/toolcall:free
+google/gemma-4-31b-it:free
