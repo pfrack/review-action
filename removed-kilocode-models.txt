@@ -3,11 +3,11 @@ nvidia/nemotron-3.5-lightning:free
 openrouter/free
 kilo-auto/free
 nvidia/nemotron-3.5-super-vl:free
+liquid/lfm-3-1.7b:free
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
 upstage/solar-mini-4-5-free
+prime-intellect/intellect-4:free
 scaledown/toolcall-fast:free
 ~recursive/flint-latest:free
 recursive/flint-v1.1:free
 scaledown/toolcall:free
-~z-ai/glm-latest:free
-z-ai/glm-5.3:free
