@@ -1,0 +1,5 @@
+google/gemma-4-31b-it:free
+scaledown/toolcall:free
+~z-ai/glm-latest:free
+z-ai/glm-5.3:free
+nvidia/nemotron-3-ultra-550b-a55b:free
